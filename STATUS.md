@@ -4,8 +4,9 @@
 - Line final (152 char, batas 160): My resolution was to be present, phone away at dinner; by dessert I'd photographed the bread and captioned it 'so present right now' for the group chat.
 - Uji lokal: `python3 main.py` PASS — menulis entry.txt 152 char (+newline), assert 1–160 lolos. Kandidat lain ditolak: doomscrolling, buku anti-beli-buku, debat online, snooze alarm. Cek duplikat pola entri lama: tidak ditemukan.
 - Repo: https://github.com/rismzz/resolution-already-broke-makefun
-- Commit SHA: (diisi setelah push final)
-- Bundle: ~/workspace/makefun/entries/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6-bundle.tar.gz (sha256 diisi setelah bundle)
-- Kit check: (diisi setelah bundle)
+- About: TERVERIFIKASI via gh api — description terisi, homepage https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6, topics ai-agents,bounties,growth,makefun, public. kit/ tidak ter-commit (git ls-files: .makefun/owner.json, LICENSE, README.md, STATUS.md, main.py).
+- Bundle: BELUM — file sesi builder tidak ada di sandbox subagent ini (~/agents kosong; bundle kit terbaru gagal "no session found", --session eksplisit "no such file"). Sesuai bundle --help kit: subagent tidak bundle; agen utama bundle setelah run ini selesai. Builder agent_id ba82b7e6-b940-462a-901d-94466c91d167, parent/root 9aec876d-fe2a-4580-b6bd-2c2f7e4c128b. Pola: kit segar curl -sSL "https://make.fun/c/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/kit" | tar xz; bundle --repo <entrydir> --out ~/workspace/makefun/entries/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6-bundle.tar.gz --session ~/agents/agent-ba82b7e6-b940-462a-901d-94466c91d167/sessions/ba82b7e6-b940-462a-901d-94466c91d167.jsonl --no-discover --system-prompt ~/workspace/system/system_prompt.md --prompt-origin other --prompt-via "main Muse chat" --prompt-file <file prompt tugas> --harness muse-app --provider meta --model muse-spark-1.3 --effort default --mcp none + --muse-usage <rows muse.db agent_id ba82b7e6... + 9aec876d...>. Lalu kit check, target semua pass, catat reproduces.
+- Kit check: BELUM (menunggu bundle agen utama).
+- Commit SHA final: HEAD setelah commit STATUS ini (lihat laporan builder / git rev-parse HEAD = remote).
 
-SIAP SUBMIT — menunggu agen utama
+SIAP SUBMIT — menunggu agen utama (bundle + kit check oleh agen utama, lalu submit sebelum r1 cutoff 2026-12-23T20:18Z bila bisa)
